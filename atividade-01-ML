@@ -1,0 +1,36 @@
+1. Explique, com suas palavras, o que é machine learning?
+
+Resposta - A capacidade de operadores programados, treinados e refinados. Seguirem e replicarem
+o conhecimentos adquiridos a partir de uma entrada de dados diversos e abrangentes.
+Usados com o fim de otimisação e replicação, através de associação.
+
+2.Explique o conceito de conjunto de treinamento, conjunto de validação e 
+conjunto de teste em machine learning.
+
+Resposta- O conjunto de treinamento seria a fase inicial, onde um algoritmo é "ensinado" pela disponibilização 
+de uma grande variedade de dados, identificar e filtrar indicadores que validem as intruções direcionadas
+a partir dos dados fornecidos.  O conjunto de validação, seria como uma "bússola" onde se mede e encontra
+nuances que podem ter sido negligênciadas,e que impactam o processo de refinamento e identificação, apenas 
+com os dados fornecidos na primeira fase de treinamento, permitindo diminuir a taxa e erro.
+O conjunto de teste, seria tão precisamente quanto o próprio nome diz. Uma "prova" de proficiência
+do algoritmo, onde seria capaz, após as fases iniciais e de refinamento, 
+processar dados de natureza desconhecida, e através dos imputs e mapeamentos feitos,
+identificar o alinhamento dessa análise, com sua biblioteca de dados validatórios.
+
+3.Explique como você lidaria com dados ausentes em um conjunto de dados 
+de treinamento.
+
+Resposta- Suprir o défict com os dados ausentes, se por motivos adversos não possível. Alimentar com instruções
+que cubram essas nuances.
+
+4.O que é uma matriz de confusão e como ela é usada para avaliar o 
+desempenho de um modelo preditivo? 
+
+Resposta- Um protótipo questionário diverso com intenção de capturar a assertividade
+da programação e processamento desenvolvido a partir dos dados que o alimentam e 
+instruem a idendificação.
+
+5.Em quais áreas (tais como construção civil, agricultura, saúde, manufatura, 
+entre outras) você acha mais interessante aplicar algoritmos de machine 
+learning? 
+Resposta- Neurociência; Robótica; Artística; Comércio.
